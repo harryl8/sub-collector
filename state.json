@@ -1,6 +1,11 @@
 {
+ "abshare/abshare.github.io": {
+  "pushed_at": "2026-12-19T02:25:27Z",
+  "html_url": "https://github.com/abshare/abshare.github.io",
+  "links": []
+ },
  "cbusifabcap/daily_free_vpn": {
-  "pushed_at": "2026-12-18T02:35:08Z",
+  "pushed_at": "2026-12-19T02:25:09Z",
   "html_url": "https://github.com/cbusifabcap/daily_free_vpn",
   "links": [
    {
@@ -46,7 +51,7 @@
   ]
  },
  "hello-world-1989/cn-news": {
-  "pushed_at": "2026-12-18T02:34:13Z",
+  "pushed_at": "2026-12-19T02:24:13Z",
   "html_url": "https://github.com/hello-world-1989/cn-news",
   "links": [
    {
@@ -75,259 +80,33 @@
    }
   ]
  },
- "AriyanMLZM/github-v2ray-configs": {
-  "pushed_at": "2026-12-18T02:30:36Z",
-  "html_url": "https://github.com/AriyanMLZM/github-v2ray-configs",
-  "links": [
-   {
-    "path": "All/All_Configs_Sub.txt",
-    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/All_Configs_Sub.txt",
-    "nodes": 294,
-    "ss_nodes": 1922,
-    "format": "plain",
-    "ok": true
-   },
-   {
-    "path": "All/Base64/All_Configs_base64_Sub.txt",
-    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/Base64/All_Configs_base64_Sub.txt",
-    "nodes": 61,
-    "ss_nodes": 1729,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "Splitted/500/Base64/Sub10_base64.txt",
-    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub10_base64.txt",
-    "nodes": 369,
-    "ss_nodes": 131,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "Splitted/500/Base64/Sub11_base64.txt",
-    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub11_base64.txt",
-    "nodes": 366,
-    "ss_nodes": 134,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "Splitted/500/Base64/Sub12_base64.txt",
-    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub12_base64.txt",
-    "nodes": 374,
-    "ss_nodes": 126,
-    "format": "base64",
-    "ok": true
-   }
-  ]
- },
- "bq2015/FreeProxies": {
-  "pushed_at": "2026-12-18T02:29:51Z",
-  "html_url": "https://github.com/bq2015/FreeProxies",
-  "links": []
- },
- "svinakraft-maker/FlareFeed": {
-  "pushed_at": "2026-12-18T02:29:07Z",
-  "html_url": "https://github.com/svinakraft-maker/FlareFeed",
-  "links": [
-   {
-    "path": "clash/ClashFone.yaml",
-    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/ClashFone.yaml",
-    "nodes": 10,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "clash/ClashPC.yaml",
-    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/ClashPC.yaml",
-    "nodes": 10,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "clash/openwrtXkeenetic.yaml",
-    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/openwrtXkeenetic.yaml",
-    "nodes": 14,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   }
-  ]
- },
- "0xRadikal/Free-v2ray-Configs": {
-  "pushed_at": "2026-12-18T02:29:06Z",
-  "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-  "links": [
-   {
-    "path": "all/clash.yaml",
-    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
-    "nodes": 287,
-    "ss_nodes": 1196,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "fast/clash.yaml",
-    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml",
-    "nodes": 1264,
-    "ss_nodes": 583,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "google/clash.yaml",
-    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/google/clash.yaml",
-    "nodes": 1416,
-    "ss_nodes": 479,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "heavy/clash.yaml",
-    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
-    "nodes": 699,
-    "ss_nodes": 814,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "light/clash.yaml",
-    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
-    "nodes": 782,
-    "ss_nodes": 800,
-    "format": "clash-yaml",
-    "ok": true
-   }
-  ]
- },
- "MustafaBaqer/VestraNet-Nodes": {
-  "pushed_at": "2026-12-18T02:28:44Z",
-  "html_url": "https://github.com/MustafaBaqer/VestraNet-Nodes",
-  "links": [
-   {
-    "path": "subscriptions/mix-base64.txt",
-    "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
-    "nodes": 716,
-    "ss_nodes": 19,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "subscriptions/mix-normal.txt",
-    "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
-    "nodes": 950,
-    "ss_nodes": 26,
-    "format": "plain",
-    "ok": true
-   }
-  ]
- },
- "siyuan211/tgsub": {
-  "pushed_at": "2026-12-18T02:26:15Z",
-  "html_url": "https://github.com/siyuan211/tgsub",
-  "links": [
-   {
-    "path": "clash.txt",
-    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/clash.txt",
-    "nodes": 1691,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "sub.b64.txt",
-    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.b64.txt",
-    "nodes": 529,
-    "ss_nodes": 420,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "sub.txt",
-    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.txt",
-    "nodes": 723,
-    "ss_nodes": 486,
-    "format": "plain",
-    "ok": true
-   },
-   {
-    "path": "src/0eb5799a/clash.txt",
-    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/src/0eb5799a/clash.txt",
-    "nodes": 104,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "src/0eb5799a/sub.txt",
-    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/src/0eb5799a/sub.txt",
-    "nodes": 33,
-    "ss_nodes": 25,
-    "format": "plain",
-    "ok": true
-   }
-  ]
- },
- "prorok210/waygate": {
-  "pushed_at": "2026-12-18T02:24:14Z",
-  "html_url": "https://github.com/prorok210/waygate",
-  "links": [
-   {
-    "path": ".github/actions/install-gitleaks/action.yml",
-    "url": "https://raw.githubusercontent.com/prorok210/waygate/main/.github/actions/install-gitleaks/action.yml",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   }
-  ]
- },
  "xiaozeng2515/vpngate-jp-sub": {
-  "pushed_at": "2026-12-18T02:23:03Z",
+  "pushed_at": "2026-12-19T02:23:11Z",
   "html_url": "https://github.com/xiaozeng2515/vpngate-jp-sub",
   "links": [
    {
     "path": "sub.yaml",
     "url": "https://raw.githubusercontent.com/xiaozeng2515/vpngate-jp-sub/main/sub.yaml",
-    "nodes": 44,
+    "nodes": 57,
     "ss_nodes": 0,
     "format": "clash-yaml",
     "ok": true
    }
   ]
  },
- "grisha-seleznev/free-vless-keys-russia": {
-  "pushed_at": "2026-12-18T02:22:41Z",
-  "html_url": "https://github.com/grisha-seleznev/free-vless-keys-russia",
-  "links": [
-   {
-    "path": "sub.txt",
-    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub.txt",
-    "nodes": 200,
-    "ss_nodes": 0,
-    "format": "plain",
-    "ok": true
-   },
-   {
-    "path": "sub_base64.txt",
-    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub_base64.txt",
-    "nodes": 200,
-    "ss_nodes": 0,
-    "format": "base64",
-    "ok": true
-   }
-  ]
+ "Romaxa55/MegaV_Public": {
+  "pushed_at": "2026-12-19T02:20:39Z",
+  "html_url": "https://github.com/Romaxa55/MegaV_Public",
+  "links": []
  },
  "Leechuihui/FreeHarbor": {
-  "pushed_at": "2026-12-18T02:20:51Z",
+  "pushed_at": "2026-12-19T02:19:57Z",
   "html_url": "https://github.com/Leechuihui/FreeHarbor",
   "links": [
    {
     "path": "sub/all.base64.txt",
     "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt",
-    "nodes": 38,
+    "nodes": 40,
     "ss_nodes": 0,
     "format": "base64",
     "ok": true
@@ -335,7 +114,7 @@
    {
     "path": "sub/all.txt",
     "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
-    "nodes": 38,
+    "nodes": 40,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
@@ -343,7 +122,7 @@
    {
     "path": "clients/clash.yaml",
     "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml",
-    "nodes": 76,
+    "nodes": 80,
     "ss_nodes": 0,
     "format": "clash-yaml",
     "ok": true
@@ -351,7 +130,7 @@
    {
     "path": "sub/best.txt",
     "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
-    "nodes": 38,
+    "nodes": 40,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
@@ -359,136 +138,81 @@
    {
     "path": "sub/trojan.txt",
     "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt",
-    "nodes": 2,
+    "nodes": 3,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
    }
   ]
  },
- "gxyandy/FreeProxiesSubscribeForClash": {
-  "pushed_at": "2026-12-18T02:20:42Z",
-  "html_url": "https://github.com/gxyandy/FreeProxiesSubscribeForClash",
+ "0xRadikal/Free-v2ray-Configs": {
+  "pushed_at": "2026-12-19T02:17:52Z",
+  "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
   "links": [
    {
-    "path": ".github/workflows/fetch-clash-subscribe.yml",
-    "url": "https://raw.githubusercontent.com/gxyandy/FreeProxiesSubscribeForClash/main/.github/workflows/fetch-clash-subscribe.yml",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   }
-  ]
- },
- "Romaxa55/MegaV_Public": {
-  "pushed_at": "2026-12-18T02:20:37Z",
-  "html_url": "https://github.com/Romaxa55/MegaV_Public",
-  "links": []
- },
- "my-henry/yidunsao": {
-  "pushed_at": "2026-12-18T02:20:14Z",
-  "html_url": "https://github.com/my-henry/yidunsao",
-  "links": [
+    "path": "all/clash.yaml",
+    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
+    "nodes": 189,
+    "ss_nodes": 1352,
+    "format": "clash-yaml",
+    "ok": true
+   },
    {
-    "path": "clash-template.yaml",
-    "url": "https://raw.githubusercontent.com/my-henry/yidunsao/main/clash-template.yaml",
-    "nodes": 2,
-    "ss_nodes": 1,
+    "path": "fast/clash.yaml",
+    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml",
+    "nodes": 1477,
+    "ss_nodes": 425,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "google/clash.yaml",
+    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/google/clash.yaml",
+    "nodes": 1413,
+    "ss_nodes": 474,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "heavy/clash.yaml",
+    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
+    "nodes": 629,
+    "ss_nodes": 878,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "light/clash.yaml",
+    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
+    "nodes": 655,
+    "ss_nodes": 925,
     "format": "clash-yaml",
     "ok": true
    }
   ]
  },
- "BIN-Network/Free-VPN-Configs": {
-  "pushed_at": "2026-12-18T02:20:06Z",
-  "html_url": "https://github.com/BIN-Network/Free-VPN-Configs",
+ "wangzihaonick/free-europe-nodes": {
+  "pushed_at": "2026-12-19T02:15:33Z",
+  "html_url": "https://github.com/wangzihaonick/free-europe-nodes",
   "links": [
    {
-    "path": "catalog/all.txt",
-    "url": "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt",
-    "nodes": 2,
-    "ss_nodes": 4,
-    "format": "plain",
-    "ok": true
-   }
-  ]
- },
- "ProblemTheCode/SylphNet-public": {
-  "pushed_at": "2026-12-18T02:18:42Z",
-  "html_url": "https://github.com/ProblemTheCode/SylphNet-public",
-  "links": [
-   {
-    "path": "sub/sub.txt",
-    "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt",
-    "nodes": 280,
-    "ss_nodes": 231,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": "sub/sub_plain.txt",
-    "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt",
-    "nodes": 280,
-    "ss_nodes": 231,
-    "format": "plain",
-    "ok": true
-   }
-  ]
- },
- "tolinkshare2/tolinkshare2.github.io": {
-  "pushed_at": "2026-12-18T02:18:38Z",
-  "html_url": "https://github.com/tolinkshare2/tolinkshare2.github.io",
-  "links": []
- },
- "auuuu4/clash-sub-auto": {
-  "pushed_at": "2026-12-18T02:08:37Z",
-  "html_url": "https://github.com/auuuu4/clash-sub-auto",
-  "links": [
-   {
-    "path": ".github/workflows/refresh-subscription.yml",
-    "url": "https://raw.githubusercontent.com/auuuu4/clash-sub-auto/main/.github/workflows/refresh-subscription.yml",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   },
-   {
-    "path": "s/y37ocm2gmz4m018gwkfbrraeaijr/sub.yaml",
-    "url": "https://raw.githubusercontent.com/auuuu4/clash-sub-auto/main/s/y37ocm2gmz4m018gwkfbrraeaijr/sub.yaml",
-    "nodes": 116,
-    "ss_nodes": 13,
+    "path": "clash.yaml",
+    "url": "https://raw.githubusercontent.com/wangzihaonick/free-europe-nodes/main/clash.yaml",
+    "nodes": 115,
+    "ss_nodes": 74,
     "format": "clash-yaml",
     "ok": true
    }
   ]
- },
- "VPNLK-online/VPNLK.online": {
-  "pushed_at": "2026-12-18T02:08:09Z",
-  "html_url": "https://github.com/VPNLK-online/VPNLK.online",
-  "links": [
-   {
-    "path": "configs/vmess-sub.txt",
-    "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt",
-    "nodes": 13,
-    "ss_nodes": 0,
-    "format": "base64",
-    "ok": true
-   }
-  ]
- },
- "ethancaldwell760-create/awesome-ai-proxy-troubleshooting": {
-  "pushed_at": "2026-12-18T02:06:06Z",
-  "html_url": "https://github.com/ethancaldwell760-create/awesome-ai-proxy-troubleshooting",
-  "links": []
  },
  "nyeinkokoaung404/V2ray-Configs": {
-  "pushed_at": "2026-12-18T02:05:50Z",
+  "pushed_at": "2026-12-19T02:14:20Z",
   "html_url": "https://github.com/nyeinkokoaung404/V2ray-Configs",
   "links": [
    {
     "path": "All_Configs_Sub.txt",
     "url": "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/All_Configs_Sub.txt",
-    "nodes": 859,
+    "nodes": 861,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
@@ -512,7 +236,7 @@
    {
     "path": "Sub11.txt",
     "url": "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub11.txt",
-    "nodes": 599,
+    "nodes": 604,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
@@ -520,15 +244,105 @@
    {
     "path": "Sub12.txt",
     "url": "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub12.txt",
-    "nodes": 174,
-    "ss_nodes": 198,
+    "nodes": 597,
+    "ss_nodes": 2,
     "format": "plain",
     "ok": true
    }
   ]
  },
+ "MustafaBaqer/VestraNet-Nodes": {
+  "pushed_at": "2026-12-19T02:13:45Z",
+  "html_url": "https://github.com/MustafaBaqer/VestraNet-Nodes",
+  "links": [
+   {
+    "path": "subscriptions/mix-base64.txt",
+    "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
+    "nodes": 713,
+    "ss_nodes": 14,
+    "format": "base64",
+    "ok": true
+   },
+   {
+    "path": "subscriptions/mix-normal.txt",
+    "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
+    "nodes": 946,
+    "ss_nodes": 16,
+    "format": "plain",
+    "ok": true
+   }
+  ]
+ },
+ "siyuan211/tgsub": {
+  "pushed_at": "2026-12-19T02:13:01Z",
+  "html_url": "https://github.com/siyuan211/tgsub",
+  "links": [
+   {
+    "path": "clash.txt",
+    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/clash.txt",
+    "nodes": 1705,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "sub.b64.txt",
+    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.b64.txt",
+    "nodes": 504,
+    "ss_nodes": 408,
+    "format": "base64",
+    "ok": true
+   },
+   {
+    "path": "sub.txt",
+    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.txt",
+    "nodes": 714,
+    "ss_nodes": 482,
+    "format": "plain",
+    "ok": true
+   },
+   {
+    "path": "src/0eb5799a/clash.txt",
+    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/src/0eb5799a/clash.txt",
+    "nodes": 104,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "src/0eb5799a/sub.txt",
+    "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/src/0eb5799a/sub.txt",
+    "nodes": 33,
+    "ss_nodes": 25,
+    "format": "plain",
+    "ok": true
+   }
+  ]
+ },
+ "auuuu4/clash-sub-auto": {
+  "pushed_at": "2026-12-19T02:08:09Z",
+  "html_url": "https://github.com/auuuu4/clash-sub-auto",
+  "links": [
+   {
+    "path": ".github/workflows/refresh-subscription.yml",
+    "url": "https://raw.githubusercontent.com/auuuu4/clash-sub-auto/main/.github/workflows/refresh-subscription.yml",
+    "nodes": 0,
+    "ss_nodes": 0,
+    "format": "unknown",
+    "ok": false
+   },
+   {
+    "path": "s/y37ocm2gmz4m018gwkfbrraeaijr/sub.yaml",
+    "url": "https://raw.githubusercontent.com/auuuu4/clash-sub-auto/main/s/y37ocm2gmz4m018gwkfbrraeaijr/sub.yaml",
+    "nodes": 117,
+    "ss_nodes": 13,
+    "format": "clash-yaml",
+    "ok": true
+   }
+  ]
+ },
  "Au1rxx/free-vpn-subscriptions": {
-  "pushed_at": "2026-12-18T02:05:22Z",
+  "pushed_at": "2026-12-19T02:07:48Z",
   "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
   "links": [
    {
@@ -542,45 +356,53 @@
    {
     "path": "output/all-verified/clash-0001.yaml",
     "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
-    "nodes": 1418,
-    "ss_nodes": 166,
+    "nodes": 1421,
+    "ss_nodes": 161,
     "format": "clash-yaml",
     "ok": true
    },
    {
     "path": "output/all-verified/clash-0002.yaml",
     "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0002.yaml",
-    "nodes": 1551,
-    "ss_nodes": 87,
+    "nodes": 1571,
+    "ss_nodes": 79,
     "format": "clash-yaml",
     "ok": true
    },
    {
     "path": "output/all-verified/clash-0003.yaml",
     "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0003.yaml",
-    "nodes": 1846,
-    "ss_nodes": 8,
+    "nodes": 1805,
+    "ss_nodes": 12,
     "format": "clash-yaml",
     "ok": true
    },
    {
     "path": "output/all-verified/clash-0004.yaml",
     "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0004.yaml",
-    "nodes": 1646,
-    "ss_nodes": 97,
+    "nodes": 1678,
+    "ss_nodes": 67,
     "format": "clash-yaml",
     "ok": true
    }
   ]
  },
  "TelegaVPN/free-vpn-keys": {
-  "pushed_at": "2026-12-18T02:04:03Z",
+  "pushed_at": "2026-12-19T02:06:01Z",
   "html_url": "https://github.com/TelegaVPN/free-vpn-keys",
   "links": [
    {
+    "path": "sub/clash/all.yaml",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/all.yaml",
+    "nodes": 192,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
     "path": "sub/base64/all.txt",
     "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/all.txt",
-    "nodes": 66,
+    "nodes": 65,
     "ss_nodes": 0,
     "format": "base64",
     "ok": true
@@ -588,7 +410,7 @@
    {
     "path": "sub/v2raytun/all.txt",
     "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/v2raytun/all.txt",
-    "nodes": 66,
+    "nodes": 65,
     "ss_nodes": 0,
     "format": "plain",
     "ok": true
@@ -596,7 +418,7 @@
    {
     "path": "sub/clash/for-russia.yaml",
     "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/for-russia.yaml",
-    "nodes": 55,
+    "nodes": 56,
     "ss_nodes": 0,
     "format": "clash-yaml",
     "ok": true
@@ -608,24 +430,11 @@
     "ss_nodes": 0,
     "format": "base64",
     "ok": true
-   },
-   {
-    "path": "sub/base64/ru-whitelist.txt",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/ru-whitelist.txt",
-    "nodes": 24,
-    "ss_nodes": 0,
-    "format": "base64",
-    "ok": true
    }
   ]
  },
- "Pawdroid/Free-servers": {
-  "pushed_at": "2026-12-18T02:04:02Z",
-  "html_url": "https://github.com/Pawdroid/Free-servers",
-  "links": []
- },
  "xiyousuiyuan/clash-subscription-manager": {
-  "pushed_at": "2026-12-18T02:03:54Z",
+  "pushed_at": "2026-12-19T02:04:20Z",
   "html_url": "https://github.com/xiyousuiyuan/clash-subscription-manager",
   "links": [
    {
@@ -638,15 +447,30 @@
    }
   ]
  },
+ "Pawdroid/Free-servers": {
+  "pushed_at": "2026-12-19T02:04:08Z",
+  "html_url": "https://github.com/Pawdroid/Free-servers",
+  "links": []
+ },
+ "toshare5/toshare5.github.io": {
+  "pushed_at": "2026-12-19T02:01:55Z",
+  "html_url": "https://github.com/toshare5/toshare5.github.io",
+  "links": []
+ },
+ "mkshare3/mkshare3.github.io": {
+  "pushed_at": "2026-12-19T02:01:11Z",
+  "html_url": "https://github.com/mkshare3/mkshare3.github.io",
+  "links": []
+ },
  "kooker/FreeSubsCheck": {
-  "pushed_at": "2026-12-18T02:00:58Z",
+  "pushed_at": "2026-12-19T02:00:54Z",
   "html_url": "https://github.com/kooker/FreeSubsCheck",
   "links": [
    {
     "path": "all.yaml",
     "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml",
-    "nodes": 14,
-    "ss_nodes": 0,
+    "nodes": 406,
+    "ss_nodes": 23,
     "format": "clash-yaml",
     "ok": true
    },
@@ -660,25 +484,25 @@
    }
   ]
  },
- "abshare3/abshare3.github.io": {
-  "pushed_at": "2026-12-18T02:00:33Z",
-  "html_url": "https://github.com/abshare3/abshare3.github.io",
+ "OpenNetCN/clash": {
+  "pushed_at": "2026-12-19T02:00:48Z",
+  "html_url": "https://github.com/OpenNetCN/clash",
   "links": []
  },
  "lanzm/MetaFetch": {
-  "pushed_at": "2026-12-18T02:00:30Z",
+  "pushed_at": "2026-12-19T02:00:37Z",
   "html_url": "https://github.com/lanzm/MetaFetch",
   "links": []
  },
  "SoliSpirit/SolVPN": {
-  "pushed_at": "2026-12-18T02:00:28Z",
+  "pushed_at": "2026-12-19T02:00:24Z",
   "html_url": "https://github.com/SoliSpirit/SolVPN",
   "links": [
    {
     "path": "all_configs.txt",
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt",
-    "nodes": 179,
-    "ss_nodes": 161,
+    "nodes": 162,
+    "ss_nodes": 197,
     "format": "plain",
     "ok": true
    },
@@ -693,31 +517,53 @@
    {
     "path": "Subscribes/sub1.txt",
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub1.txt",
-    "nodes": 15,
-    "ss_nodes": 6,
+    "nodes": 14,
+    "ss_nodes": 16,
     "format": "plain",
     "ok": true
    },
    {
     "path": "Subscribes/sub10.txt",
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt",
-    "nodes": 40,
-    "ss_nodes": 10,
+    "nodes": 25,
+    "ss_nodes": 25,
     "format": "plain",
     "ok": true
    },
    {
     "path": "Subscribes/sub11.txt",
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub11.txt",
-    "nodes": 30,
-    "ss_nodes": 20,
+    "nodes": 35,
+    "ss_nodes": 15,
     "format": "plain",
     "ok": true
    }
   ]
  },
+ "WilliamQXZ/free-nodes-sr": {
+  "pushed_at": "2026-12-19T02:00:20Z",
+  "html_url": "https://github.com/WilliamQXZ/free-nodes-sr",
+  "links": [
+   {
+    "path": "sr-sub-us.yaml",
+    "url": "https://raw.githubusercontent.com/WilliamQXZ/free-nodes-sr/main/sr-sub-us.yaml",
+    "nodes": 0,
+    "ss_nodes": 1,
+    "format": "clash-yaml",
+    "ok": false
+   },
+   {
+    "path": "sr-sub.yaml",
+    "url": "https://raw.githubusercontent.com/WilliamQXZ/free-nodes-sr/main/sr-sub.yaml",
+    "nodes": 0,
+    "ss_nodes": 14,
+    "format": "clash-yaml",
+    "ok": false
+   }
+  ]
+ },
  "kzeng/free-proxy-airport": {
-  "pushed_at": "2026-12-18T02:00:05Z",
+  "pushed_at": "2026-12-19T02:00:05Z",
   "html_url": "https://github.com/kzeng/free-proxy-airport",
   "links": [
    {
@@ -746,19 +592,14 @@
    }
   ]
  },
- "junjun266/FreeProxyGo": {
-  "pushed_at": "2026-12-18T02:00:04Z",
-  "html_url": "https://github.com/junjun266/FreeProxyGo",
-  "links": []
- },
  "rekt0ro/ProxyRift": {
-  "pushed_at": "2026-12-18T01:57:49Z",
+  "pushed_at": "2026-12-19T01:55:43Z",
   "html_url": "https://github.com/rekt0ro/ProxyRift",
   "links": [
    {
     "path": "subscriptions/all-clash.yaml",
     "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml",
-    "nodes": 2177,
+    "nodes": 2520,
     "ss_nodes": 0,
     "format": "clash-yaml",
     "ok": true
@@ -766,23 +607,23 @@
    {
     "path": "subscriptions/all-base64.txt",
     "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt",
-    "nodes": 714,
-    "ss_nodes": 99,
+    "nodes": 708,
+    "ss_nodes": 39,
     "format": "base64",
     "ok": true
    },
    {
     "path": "subscriptions/all.txt",
     "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt",
-    "nodes": 987,
-    "ss_nodes": 118,
+    "nodes": 943,
+    "ss_nodes": 41,
     "format": "plain",
     "ok": true
    },
    {
     "path": "subscriptions/light-clash.yaml",
     "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
-    "nodes": 230,
+    "nodes": 332,
     "ss_nodes": 0,
     "format": "clash-yaml",
     "ok": true
@@ -790,63 +631,187 @@
    {
     "path": "subscriptions/light-base64.txt",
     "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-base64.txt",
-    "nodes": 103,
-    "ss_nodes": 20,
+    "nodes": 157,
+    "ss_nodes": 18,
     "format": "base64",
     "ok": true
    }
   ]
  },
- "Andrejewild/hiddify-singbox-configs-ru": {
-  "pushed_at": "2026-12-18T01:54:37Z",
-  "html_url": "https://github.com/Andrejewild/hiddify-singbox-configs-ru",
+ "VPNLK-online/VPNLK.online": {
+  "pushed_at": "2026-12-19T01:54:55Z",
+  "html_url": "https://github.com/VPNLK-online/VPNLK.online",
   "links": [
    {
-    "path": "sub.txt",
-    "url": "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt",
-    "nodes": 20,
+    "path": "configs/vmess-sub.txt",
+    "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt",
+    "nodes": 11,
     "ss_nodes": 0,
-    "format": "plain",
+    "format": "base64",
     "ok": true
    }
   ]
  },
- "Andrejewild/happ-v2rayng-configs": {
-  "pushed_at": "2026-12-18T01:54:15Z",
-  "html_url": "https://github.com/Andrejewild/happ-v2rayng-configs",
-  "links": [
-   {
-    "path": "sub.txt",
-    "url": "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/sub.txt",
-    "nodes": 20,
-    "ss_nodes": 0,
-    "format": "plain",
-    "ok": true
-   }
-  ]
- },
- "Chien-W/vpn-panel": {
-  "pushed_at": "2026-12-18T01:53:35Z",
-  "html_url": "https://github.com/Chien-W/vpn-panel",
+ "Kurdeus/V2ray-Workflow": {
+  "pushed_at": "2026-12-19T01:51:38Z",
+  "html_url": "https://github.com/Kurdeus/V2ray-Workflow",
   "links": []
  },
  "ddaada11/cheap-airport-direct": {
-  "pushed_at": "2026-12-18T01:51:32Z",
+  "pushed_at": "2026-12-19T01:46:18Z",
   "html_url": "https://github.com/ddaada11/cheap-airport-direct",
   "links": []
  },
- "2716190547/Rclash": {
-  "pushed_at": "2026-12-18T01:41:50Z",
-  "html_url": "https://github.com/2716190547/Rclash",
+ "v2raynnodes/clashnode": {
+  "pushed_at": "2026-12-19T01:39:42Z",
+  "html_url": "https://github.com/v2raynnodes/clashnode",
   "links": []
  },
- "ddaada11/stable-airport-guide": {
-  "pushed_at": "2026-12-18T01:37:24Z",
-  "html_url": "https://github.com/ddaada11/stable-airport-guide",
+ "v2raynnodes/v2rayclash": {
+  "pushed_at": "2026-12-19T01:35:07Z",
+  "html_url": "https://github.com/v2raynnodes/v2rayclash",
   "links": []
+ },
+ "v2raynnodes/clashfree": {
+  "pushed_at": "2026-12-19T01:31:29Z",
+  "html_url": "https://github.com/v2raynnodes/clashfree",
+  "links": [
+   {
+    "path": "clash.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml",
+    "nodes": 18,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/blues.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/blues.yaml",
+    "nodes": 423,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/clashmeta.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/clashmeta.yaml",
+    "nodes": 180,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/ndnode.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/ndnode.yaml",
+    "nodes": 25,
+    "ss_nodes": 3,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/nodefree.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/nodefree.yaml",
+    "nodes": 16,
+    "ss_nodes": 3,
+    "format": "clash-yaml",
+    "ok": true
+   }
+  ]
+ },
+ "AriyanMLZM/github-v2ray-configs": {
+  "pushed_at": "2026-12-19T01:30:41Z",
+  "html_url": "https://github.com/AriyanMLZM/github-v2ray-configs",
+  "links": [
+   {
+    "path": "All/All_Configs_Sub.txt",
+    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/All_Configs_Sub.txt",
+    "nodes": 256,
+    "ss_nodes": 1911,
+    "format": "plain",
+    "ok": true
+   },
+   {
+    "path": "All/Base64/All_Configs_base64_Sub.txt",
+    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/Base64/All_Configs_base64_Sub.txt",
+    "nodes": 60,
+    "ss_nodes": 1659,
+    "format": "base64",
+    "ok": true
+   },
+   {
+    "path": "Splitted/500/Base64/Sub10_base64.txt",
+    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub10_base64.txt",
+    "nodes": 373,
+    "ss_nodes": 127,
+    "format": "base64",
+    "ok": true
+   },
+   {
+    "path": "Splitted/500/Base64/Sub11_base64.txt",
+    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub11_base64.txt",
+    "nodes": 373,
+    "ss_nodes": 127,
+    "format": "base64",
+    "ok": true
+   },
+   {
+    "path": "Splitted/500/Base64/Sub12_base64.txt",
+    "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Base64/Sub12_base64.txt",
+    "nodes": 385,
+    "ss_nodes": 115,
+    "format": "base64",
+    "ok": true
+   }
+  ]
+ },
+ "v2raynnodes/v2rayfree": {
+  "pushed_at": "2026-12-19T01:29:39Z",
+  "html_url": "https://github.com/v2raynnodes/v2rayfree",
+  "links": [
+   {
+    "path": "nodes/blues.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/blues.yaml",
+    "nodes": 423,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/clashmeta.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/clashmeta.yaml",
+    "nodes": 180,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/ndnode.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/ndnode.yaml",
+    "nodes": 25,
+    "ss_nodes": 3,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/nodefree.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/nodefree.yaml",
+    "nodes": 16,
+    "ss_nodes": 3,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/nodev2ray.yaml",
+    "url": "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/nodev2ray.yaml",
+    "nodes": 68,
+    "ss_nodes": 12,
+    "format": "clash-yaml",
+    "ok": true
+   }
+  ]
  },
  "ikdeaplop/clash-aggregate": {
-  "pushed_at": "2026-12-18T01:35:13Z",
+  "pushed_at": "2026-12-19T01:28:55Z",
   "html_url": "https://github.com/ikdeaplop/clash-aggregate",
   "links": [
    {
@@ -859,8 +824,18 @@
    }
   ]
  },
+ "ddaada11/stable-airport-guide": {
+  "pushed_at": "2026-12-19T01:28:43Z",
+  "html_url": "https://github.com/ddaada11/stable-airport-guide",
+  "links": []
+ },
+ "v2raynnodes/v2raynnodes.github.io": {
+  "pushed_at": "2026-12-19T01:28:17Z",
+  "html_url": "https://github.com/v2raynnodes/v2raynnodes.github.io",
+  "links": []
+ },
  "yongce-liu/proxy-pool": {
-  "pushed_at": "2026-12-18T01:34:50Z",
+  "pushed_at": "2026-12-19T01:26:18Z",
   "html_url": "https://github.com/yongce-liu/proxy-pool",
   "links": [
    {
@@ -881,136 +856,131 @@
    }
   ]
  },
- "llcvds/gh-nodes": {
-  "pushed_at": "2026-12-18T01:34:34Z",
-  "html_url": "https://github.com/llcvds/gh-nodes",
+ "Andrejewild/hiddify-singbox-configs-ru": {
+  "pushed_at": "2026-12-19T01:25:32Z",
+  "html_url": "https://github.com/Andrejewild/hiddify-singbox-configs-ru",
   "links": [
    {
-    "path": "output/sub.txt",
-    "url": "https://raw.githubusercontent.com/llcvds/gh-nodes/main/output/sub.txt",
-    "nodes": 680,
-    "ss_nodes": 178,
-    "format": "base64",
+    "path": "sub.txt",
+    "url": "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt",
+    "nodes": 20,
+    "ss_nodes": 0,
+    "format": "plain",
     "ok": true
    }
   ]
  },
- "Nexuspt753/GitHub-Sub-Scanner": {
-  "pushed_at": "2026-12-18T01:31:15Z",
-  "html_url": "https://github.com/Nexuspt753/GitHub-Sub-Scanner",
+ "Andrejewild/happ-v2rayng-configs": {
+  "pushed_at": "2026-12-19T01:25:09Z",
+  "html_url": "https://github.com/Andrejewild/happ-v2rayng-configs",
   "links": [
    {
-    "path": "subs/all.yaml",
-    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/all.yaml",
-    "nodes": 800,
-    "ss_nodes": 853,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "subs/isp/all-things-it-srl.yaml",
-    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/all-things-it-srl.yaml",
-    "nodes": 4,
+    "path": "sub.txt",
+    "url": "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/sub.txt",
+    "nodes": 20,
     "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "subs/isp/ben-oliver-mallow.yaml",
-    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/ben-oliver-mallow.yaml",
-    "nodes": 4,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "subs/isp/hudson-valley-host.yaml",
-    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/hudson-valley-host.yaml",
-    "nodes": 3,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
-    "ok": true
-   },
-   {
-    "path": "subs/isp/liberally-network-llc.yaml",
-    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/liberally-network-llc.yaml",
-    "nodes": 4,
-    "ss_nodes": 0,
-    "format": "clash-yaml",
+    "format": "plain",
     "ok": true
    }
   ]
  },
- "lightanbaby1131-alt/Online-Clash": {
-  "pushed_at": "2026-12-18T01:28:25Z",
-  "html_url": "https://github.com/lightanbaby1131-alt/Online-Clash",
-  "links": []
- },
- "jinjin2030/mibei77": {
-  "pushed_at": "2026-12-18T01:26:44Z",
-  "html_url": "https://github.com/jinjin2030/mibei77",
+ "freenodess/freenodess": {
+  "pushed_at": "2026-12-19T01:22:46Z",
+  "html_url": "https://github.com/freenodess/freenodess",
   "links": [
    {
-    "path": "mibei-clash.yaml",
-    "url": "https://raw.githubusercontent.com/jinjin2030/mibei77/main/mibei-clash.yaml",
-    "nodes": 313,
-    "ss_nodes": 88,
-    "format": "clash-yaml",
-    "ok": true
-   }
-  ]
- },
- "arsalan-codes/configx2ray-singbox": {
-  "pushed_at": "2026-12-18T01:26:05Z",
-  "html_url": "https://github.com/arsalan-codes/configx2ray-singbox",
-  "links": [
-   {
-    "path": "dist/subscription.txt",
-    "url": "https://raw.githubusercontent.com/arsalan-codes/configx2ray-singbox/main/dist/subscription.txt",
-    "nodes": 27,
-    "ss_nodes": 21,
-    "format": "base64",
-    "ok": true
-   }
-  ]
- },
- "zhimingyang25/v2rayn-subscription": {
-  "pushed_at": "2026-12-18T01:25:08Z",
-  "html_url": "https://github.com/zhimingyang25/v2rayn-subscription",
-  "links": [
-   {
-    "path": ".github/workflows/refresh-subscription.yml",
-    "url": "https://raw.githubusercontent.com/zhimingyang25/v2rayn-subscription/main/.github/workflows/refresh-subscription.yml",
+    "path": ".github/workflows/Fetch Free VPN Nodes.yml",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/.github/workflows/Fetch%20Free%20VPN%20Nodes.yml",
     "nodes": 0,
     "ss_nodes": 0,
     "format": "unknown",
     "ok": false
    },
    {
-    "path": "subscriptions/v2rayn-tls-http.txt",
-    "url": "https://raw.githubusercontent.com/zhimingyang25/v2rayn-subscription/main/subscriptions/v2rayn-tls-http.txt",
-    "nodes": 1,
-    "ss_nodes": 0,
+    "path": "nodes/clash.yaml",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/clash.yaml",
+    "nodes": 1549,
+    "ss_nodes": 190,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "output/clash.yaml",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/output/clash.yaml",
+    "nodes": 102,
+    "ss_nodes": 1,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "nodes/v2ray-base64.txt",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/v2ray-base64.txt",
+    "nodes": 808,
+    "ss_nodes": 170,
     "format": "base64",
     "ok": true
    },
    {
-    "path": "subscriptions/v2rayn.txt",
-    "url": "https://raw.githubusercontent.com/zhimingyang25/v2rayn-subscription/main/subscriptions/v2rayn.txt",
-    "nodes": 1,
-    "ss_nodes": 0,
+    "path": "output/nodes.txt",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/output/nodes.txt",
+    "nodes": 99,
+    "ss_nodes": 1,
+    "format": "plain",
+    "ok": true
+   }
+  ]
+ },
+ "freenodess/freenode": {
+  "pushed_at": "2026-12-19T01:22:00Z",
+  "html_url": "https://github.com/freenodess/freenode",
+  "links": []
+ },
+ "llcvds/gh-nodes": {
+  "pushed_at": "2026-12-19T01:21:13Z",
+  "html_url": "https://github.com/llcvds/gh-nodes",
+  "links": [
+   {
+    "path": "output/sub.txt",
+    "url": "https://raw.githubusercontent.com/llcvds/gh-nodes/main/output/sub.txt",
+    "nodes": 578,
+    "ss_nodes": 277,
     "format": "base64",
     "ok": true
    }
   ]
  },
- "v2raynnodes/clashnode": {
-  "pushed_at": "2026-12-18T01:24:52Z",
-  "html_url": "https://github.com/v2raynnodes/clashnode",
-  "links": []
+ "svinakraft-maker/FlareFeed": {
+  "pushed_at": "2026-12-19T01:21:07Z",
+  "html_url": "https://github.com/svinakraft-maker/FlareFeed",
+  "links": [
+   {
+    "path": "clash/ClashFone.yaml",
+    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/ClashFone.yaml",
+    "nodes": 10,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "clash/ClashPC.yaml",
+    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/ClashPC.yaml",
+    "nodes": 10,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "clash/openwrtXkeenetic.yaml",
+    "url": "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/clash/openwrtXkeenetic.yaml",
+    "nodes": 14,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   }
+  ]
  },
  "vincent20240707/free-v2ray-nodes": {
-  "pushed_at": "2026-12-18T01:24:03Z",
+  "pushed_at": "2026-12-19T01:20:25Z",
   "html_url": "https://github.com/vincent20240707/free-v2ray-nodes",
   "links": [
    {
@@ -1039,13 +1009,13 @@
    }
   ]
  },
- "v2raynnodes/v2rayclash": {
-  "pushed_at": "2026-12-18T01:21:34Z",
-  "html_url": "https://github.com/v2raynnodes/v2rayclash",
+ "CAA-Family/CAA_V2ray": {
+  "pushed_at": "2026-12-19T01:20:05Z",
+  "html_url": "https://github.com/CAA-Family/CAA_V2ray",
   "links": []
  },
  "lemonnova/free-clash-nodes": {
-  "pushed_at": "2026-12-18T01:19:59Z",
+  "pushed_at": "2026-12-19T01:20:02Z",
   "html_url": "https://github.com/lemonnova/free-clash-nodes",
   "links": [
    {
@@ -1083,114 +1053,207 @@
    {
     "path": "sub/nodes.txt",
     "url": "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt",
-    "nodes": 10,
-    "ss_nodes": 14,
+    "nodes": 6,
+    "ss_nodes": 22,
     "format": "plain",
     "ok": true
    }
   ]
  },
- "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub": {
-  "pushed_at": "2026-12-18T01:18:27Z",
-  "html_url": "https://github.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
+ "Nexuspt753/GitHub-Sub-Scanner": {
+  "pushed_at": "2026-12-19T01:19:47Z",
+  "html_url": "https://github.com/Nexuspt753/GitHub-Sub-Scanner",
   "links": [
    {
-    "path": "sub.txt",
-    "url": "https://raw.githubusercontent.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub/main/sub.txt",
-    "nodes": 174,
-    "ss_nodes": 26,
+    "path": "subs/all.yaml",
+    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/all.yaml",
+    "nodes": 822,
+    "ss_nodes": 843,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "subs/isp/all-things-it-srl.yaml",
+    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/all-things-it-srl.yaml",
+    "nodes": 4,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "subs/isp/ben-oliver-mallow.yaml",
+    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/ben-oliver-mallow.yaml",
+    "nodes": 4,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "subs/isp/hudson-valley-host.yaml",
+    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/hudson-valley-host.yaml",
+    "nodes": 3,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   },
+   {
+    "path": "subs/isp/liberally-network-llc.yaml",
+    "url": "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/main/subs/isp/liberally-network-llc.yaml",
+    "nodes": 4,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
+    "ok": true
+   }
+  ]
+ },
+ "clash-s/clash-s.github.io": {
+  "pushed_at": "2026-12-19T01:16:19Z",
+  "html_url": "https://github.com/clash-s/clash-s.github.io",
+  "links": []
+ },
+ "Z-ikko/ZikkO-Vpn-configs": {
+  "pushed_at": "2026-12-19T01:15:06Z",
+  "html_url": "https://github.com/Z-ikko/ZikkO-Vpn-configs",
+  "links": [
+   {
+    "path": "sub/all.txt",
+    "url": "https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/all.txt",
+    "nodes": 593,
+    "ss_nodes": 185,
     "format": "plain",
     "ok": true
    },
    {
-    "path": "sub_base64.txt",
-    "url": "https://raw.githubusercontent.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub/main/sub_base64.txt",
-    "nodes": 174,
-    "ss_nodes": 26,
-    "format": "base64",
+    "path": "sub/1.txt",
+    "url": "https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/1.txt",
+    "nodes": 178,
+    "ss_nodes": 122,
+    "format": "plain",
+    "ok": true
+   },
+   {
+    "path": "sub/2.txt",
+    "url": "https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/2.txt",
+    "nodes": 265,
+    "ss_nodes": 35,
+    "format": "plain",
+    "ok": true
+   },
+   {
+    "path": "sub/3.txt",
+    "url": "https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/3.txt",
+    "nodes": 220,
+    "ss_nodes": 80,
+    "format": "plain",
+    "ok": true
+   },
+   {
+    "path": "sub/4.txt",
+    "url": "https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/4.txt",
+    "nodes": 167,
+    "ss_nodes": 133,
+    "format": "plain",
+    "ok": true
+   }
+  ]
+ },
+ "lightanbaby1131-alt/Online-Clash": {
+  "pushed_at": "2026-12-19T01:14:38Z",
+  "html_url": "https://github.com/lightanbaby1131-alt/Online-Clash",
+  "links": []
+ },
+ "nimazolfaghari66-sketch/iran-vpn-radar": {
+  "pushed_at": "2026-12-19T01:11:42Z",
+  "html_url": "https://github.com/nimazolfaghari66-sketch/iran-vpn-radar",
+  "links": []
+ },
+ "clashv2rayu/clashv2rayu.github.io": {
+  "pushed_at": "2026-12-19T01:11:42Z",
+  "html_url": "https://github.com/clashv2rayu/clashv2rayu.github.io",
+  "links": []
+ },
+ "TG-NAV/nodeshare": {
+  "pushed_at": "2026-12-19T01:06:35Z",
+  "html_url": "https://github.com/TG-NAV/nodeshare",
+  "links": [
+   {
+    "path": "clash.yaml",
+    "url": "https://raw.githubusercontent.com/TG-NAV/nodeshare/main/clash.yaml",
+    "nodes": 0,
+    "ss_nodes": 0,
+    "format": "unknown",
+    "ok": false
+   },
+   {
+    "path": "v2ray.txt",
+    "url": "https://raw.githubusercontent.com/TG-NAV/nodeshare/main/v2ray.txt",
+    "nodes": 0,
+    "ss_nodes": 0,
+    "format": "unknown",
+    "ok": false
+   }
+  ]
+ },
+ "gxyandy/FreeProxiesSubscribeForClash": {
+  "pushed_at": "2026-12-19T01:04:55Z",
+  "html_url": "https://github.com/gxyandy/FreeProxiesSubscribeForClash",
+  "links": [
+   {
+    "path": ".github/workflows/fetch-clash-subscribe.yml",
+    "url": "https://raw.githubusercontent.com/gxyandy/FreeProxiesSubscribeForClash/main/.github/workflows/fetch-clash-subscribe.yml",
+    "nodes": 0,
+    "ss_nodes": 0,
+    "format": "unknown",
+    "ok": false
+   }
+  ]
+ },
+ "TG-NAV/clashnode": {
+  "pushed_at": "2026-12-19T01:04:53Z",
+  "html_url": "https://github.com/TG-NAV/clashnode",
+  "links": [
+   {
+    "path": "assets/website/fonts/clashnode/a.txt",
+    "url": "https://raw.githubusercontent.com/TG-NAV/clashnode/main/assets/website/fonts/clashnode/a.txt",
+    "nodes": 0,
+    "ss_nodes": 0,
+    "format": "unknown",
+    "ok": false
+   }
+  ]
+ },
+ "LancelotRar/free-subs": {
+  "pushed_at": "2026-12-19T01:04:37Z",
+  "html_url": "https://github.com/LancelotRar/free-subs",
+  "links": [
+   {
+    "path": "src/vpngate-nodes/all-nodes-generated.yaml",
+    "url": "https://raw.githubusercontent.com/LancelotRar/free-subs/main/src/vpngate-nodes/all-nodes-generated.yaml",
+    "nodes": 128,
+    "ss_nodes": 0,
+    "format": "clash-yaml",
     "ok": true
    }
   ]
  },
  "hysteria350/free-jichang": {
-  "pushed_at": "2026-12-18T01:17:47Z",
+  "pushed_at": "2026-12-19T01:04:37Z",
   "html_url": "https://github.com/hysteria350/free-jichang",
   "links": []
  },
  "VoroninaYanina/free-nodes": {
-  "pushed_at": "2026-12-18T01:17:12Z",
+  "pushed_at": "2026-12-19T01:03:46Z",
   "html_url": "https://github.com/VoroninaYanina/free-nodes",
   "links": []
  },
- "nimazolfaghari66-sketch/iran-vpn-radar": {
-  "pushed_at": "2026-12-18T01:17:09Z",
-  "html_url": "https://github.com/nimazolfaghari66-sketch/iran-vpn-radar",
-  "links": []
- },
  "free-proxy-nodes/free-nodes": {
-  "pushed_at": "2026-12-18T01:17:09Z",
+  "pushed_at": "2026-12-19T01:03:42Z",
   "html_url": "https://github.com/free-proxy-nodes/free-nodes",
   "links": []
  },
  "crashgfw/free-airport-nodes": {
-  "pushed_at": "2026-12-18T01:17:05Z",
+  "pushed_at": "2026-12-19T01:03:38Z",
   "html_url": "https://github.com/crashgfw/free-airport-nodes",
-  "links": []
- },
- "qubertuwu/whitelist": {
-  "pushed_at": "2026-12-18T01:16:54Z",
-  "html_url": "https://github.com/qubertuwu/whitelist",
-  "links": []
- },
- "teknovpnhub/v2ray-subscription": {
-  "pushed_at": "2026-12-18T01:16:28Z",
-  "html_url": "https://github.com/teknovpnhub/v2ray-subscription",
-  "links": [
-   {
-    "path": "subscriptions/habib.mojallal.txt",
-    "url": "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/main/subscriptions/habib.mojallal.txt",
-    "nodes": 105,
-    "ss_nodes": 45,
-    "format": "base64",
-    "ok": true
-   },
-   {
-    "path": ".github/workflows/update_subscriptions.yml",
-    "url": "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/main/.github/workflows/update_subscriptions.yml",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   },
-   {
-    "path": "subscriptions/a.ahmadi.txt",
-    "url": "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/main/subscriptions/a.ahmadi.txt",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   },
-   {
-    "path": "subscriptions/a.reza.txt",
-    "url": "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/main/subscriptions/a.reza.txt",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   },
-   {
-    "path": "subscriptions/afshin.txt",
-    "url": "https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/main/subscriptions/afshin.txt",
-    "nodes": 0,
-    "ss_nodes": 0,
-    "format": "unknown",
-    "ok": false
-   }
-  ]
- },
- "xrayfree/free-ssr-ss-v2ray-vpn-clash": {
-  "pushed_at": "2026-12-18T01:15:09Z",
-  "html_url": "https://github.com/xrayfree/free-ssr-ss-v2ray-vpn-clash",
   "links": []
  }
 }
